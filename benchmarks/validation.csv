@@ -1,0 +1,20 @@
+group,name,size,window,pairs,standard_input_tokens,ingra_input_tokens,standard_correct,ingra_correct,gained,lost,ingra_shorter
+reader,SmolLM,1.7B,2k,300,416848,158517,47,112,82,17,300
+reader,Phi-2,2.7B,2k,300,416521,152097,57,119,79,17,300
+reader,OLMo 2,1.0B,4k,300,922651,145037,114,120,42,36,300
+reader,StableLM 2,1.6B,4k,300,937459,155408,97,142,76,31,300
+reader,Granite 3.0,2.0B,4k,300,956309,166483,113,194,92,11,300
+reader,Phi-3 Mini,3.8B,2k,300,417209,167277,80,170,93,3,300
+reader,Llama 2,7.0B,4k,300,960594,172039,135,161,66,40,300
+reader,Falcon 3,1.0B,8k,300,1362447,165976,96,105,38,29,300
+reader,SmolLM2,1.7B,8k,300,1373935,171402,114,121,51,44,300
+reader,Gemma 2,2.6B,8k,300,1280692,153485,138,162,48,24,300
+context,Whole history fit,,,1153,3967052,608149,451,510,189,130,1153
+context,Newest text only,,,1847,5077613,999572,540,896,478,122,1847
+question,Answerable,,,2400,7227796,1283920,612,903,517,226,2400
+question,Missing information,,,600,1816869,323801,379,503,150,26,600
+question,Facts,,,600,1831887,285126,268,382,186,72,600
+question,Event dates,,,600,1815969,279725,53,53,40,40,600
+question,Current information,,,300,954262,150637,123,169,81,35,300
+question,Previous information,,,300,911959,132692,71,142,98,27,300
+question,Multiple sources,,,600,1713719,435740,97,157,112,52,600

@@ -30,5 +30,31 @@ def summarize(path):
         print(f"{1-means['Ingra']/means['Standard']:.1%} fewer input tokens, higher scores for {wins}/10 readers\n")
 
 
+def summarize_validation(path):
+    """The subset rows overlap. Only sum the ten disjoint reader rows."""
+    with path.open(encoding="utf-8", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    readers = [r for r in rows if r["group"] == "reader"]
+    contexts = [r for r in rows if r["group"] == "context"]
+    assert len(readers) == len({r["name"] for r in readers}) == 10
+    assert all(int(r["pairs"]) == 300 for r in readers)
+    for r in rows:
+        assert int(r["gained"]) - int(r["lost"]) == int(r["ingra_correct"]) - int(r["standard_correct"])
+
+    totals = {}
+    for key in ("pairs", "standard_input_tokens", "ingra_input_tokens", "standard_correct",
+                "ingra_correct", "gained", "lost", "ingra_shorter"):
+        totals[key] = sum(int(r[key]) for r in readers)
+        assert totals[key] == sum(int(r[key]) for r in contexts)
+    n = totals["pairs"]
+    before, after = totals["standard_input_tokens"], totals["ingra_input_tokens"]
+    delta = (totals["ingra_correct"] - totals["standard_correct"]) / n
+    print(f"Ingra 1.0 validation · {n:,} pairs across 300 held-out histories")
+    print(f"Mean input   {before / n:,.0f} → {after / n:,.0f} tokens ({1-after / before:.1%} fewer)")
+    print(f"Accuracy     {totals['standard_correct'] / n:.1%} → {totals['ingra_correct'] / n:.1%} "
+          f"({100 * delta:+.1f} percentage points)")
+
+
 if __name__ == "__main__":
     summarize(Path(__file__).with_name("results.csv"))
+    summarize_validation(Path(__file__).with_name("validation.csv"))

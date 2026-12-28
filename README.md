@@ -10,6 +10,8 @@ Ingra gives small language models memory across long conversations. It keeps eve
 
 The 57–78% range compares mean input tokens across ten readers on each benchmark. These are local evaluations with 2k, 4k and 8k windows. LongMemEval-S uses a 124-question subset. The walk checkpoint varies by benchmark. [See the protocol, limitations and raw totals](docs/RESULTS.md).
 
+**[Ingra 1.0 validation](docs/VALIDATION.md#results)** used one default checkpoint across all ten readers on 300 held-out conversations with generated questions. Mean input fell from 3,015 to 536 tokens (82.2% fewer), and graded accuracy went from 33.0% to 46.9%. These results are separate from the three benchmarks above.
+
 ## Run locally
 
 Use Python 3.10 or later in a virtual environment. The first call downloads [multilingual E5-small](https://huggingface.co/intfloat/multilingual-e5-small). The walk and routing weights ship with Ingra.
@@ -57,6 +59,15 @@ The budget estimates the size of the retrieved passages. Use your reader’s tok
 The router and passage filter together occupy 83.5 KiB. The walk has 610,710 parameters. The embedder and your reader are separate. No extra language model grades passages during retrieval.
 
 ## Results and limitations
+
+<details>
+<summary>Ingra 1.0 · default checkpoint · 300 held-out conversations</summary>
+
+![Ingra 1.0 graded accuracy and token savings by whether the full history fit](docs/assets/validation.png)
+
+[Results by reader and question type](docs/VALIDATION.md) · [Validation CSV](benchmarks/validation.csv)
+
+</details>
 
 <details>
 <summary>Benchmark: BEAM · 35 histories · 700 questions per reader</summary>
