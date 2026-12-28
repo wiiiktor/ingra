@@ -2,24 +2,11 @@ main { grid-template-columns: 1fr 460px; }
 #stats .stat span { font-size: 20px; }
 #stats .stat.ctx span { color: #5a3fb8; }
 #stats .stat.read span { color: var(--green-deep); }
-#legend i.seed { background: var(--panel); border-color: #e0a800; }
 #legend i.pick { background: var(--green); }
-#legend i.gold { background: var(--panel); border-color: var(--red); }
 aside { overflow-y: auto; }
-#qText { font-size: 18px; font-weight: 800; }
-#ansCard .ans { display: grid; grid-template-columns: 112px 1fr; gap: 8px; padding: 6px 0; border-bottom: 2px solid var(--hair-soft); }
-#ansCard .ans:last-child { border-bottom: 0; }
-#ansCard em { font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; line-height: 1.3; }
-#ansCard .ans span { font-size: 15px; }
-#ansCard .ans.ok span::before { content: "✓ "; color: var(--green-deep); font-weight: 900; }
-#ansCard .ans.bad span::before { content: "✗ "; color: var(--red); font-weight: 900; }
-#ansCard .ans small { display: block; font-size: 12px; font-weight: 700; color: #5d5f55; }
 #readList { display: flex; flex-direction: column; gap: 6px; max-height: 42vh; overflow-y: auto; }
-.rd { border: 2px solid var(--hair); border-radius: 12px; padding: 6px 9px; cursor: pointer; font-size: 13px; line-height: 1.35; }
+.rd { text-align: left; overflow-wrap: anywhere; box-shadow: none; border: 2px solid var(--hair); border-radius: 12px; padding: 6px 9px; cursor: pointer; font-size: 13px; line-height: 1.35; }
 .rd:hover { border-color: var(--ink); }
-.rd b { font-size: 11px; letter-spacing: .04em; text-transform: uppercase; }
-.rd.gold { border-color: var(--red); background: var(--red-soft); }
-.rd .who { font-weight: 800; }
 #tip { white-space: pre-wrap; font-size: 13px; line-height: 1.4; max-height: 50vh; overflow: hidden; }
 footer { border-top: var(--line) solid var(--ink); padding: 6px 18px; font-size: 13px; display: flex; gap: 18px; flex-wrap: wrap; }
 @media (max-width: 760px) {
@@ -30,7 +17,7 @@ footer { border-top: var(--line) solid var(--ink); padding: 6px 18px; font-size:
   #steps .step:nth-child(n+2) { display: none; }
 }
 #liveLog { display: flex; flex-direction: column; gap: 6px; max-height: 30vh; overflow-y: auto; margin-bottom: 8px; }
-.lm { border-radius: 12px; padding: 6px 10px; font-size: 14px; line-height: 1.4; border: 2px solid var(--hair); white-space: pre-wrap; }
+.lm { border-radius: 12px; padding: 6px 10px; font-size: 14px; overflow-wrap: anywhere; line-height: 1.4; border: 2px solid var(--hair); white-space: pre-wrap; }
 .lm.user { background: var(--green-soft); align-self: flex-end; max-width: 88%; }
 .lm.bot { background: var(--yellow-soft); max-width: 94%; }
 .lm small { display: block; font-size: 12px; font-weight: 700; color: #5d5f55; margin-top: 3px; }

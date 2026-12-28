@@ -8,7 +8,7 @@ python -m pytest -q
 python benchmarks/summarize.py
 ```
 
-The unit tests use deterministic fixture vectors and bundled weights. They need no API key or reader. The observatory example downloads E5-small on first use.
+The unit tests use deterministic fixture vectors and bundled weights. They need no API key or reader.
 
 For a retrieval change, include a small synthetic example, the expected source IDs and a test. Keep evaluation questions out of training. Report both the evidence found and the answer score whenever possible. State the checkpoint, input budget and reader settings. A change to cost or token count can matter even when the answer is unchanged.
 

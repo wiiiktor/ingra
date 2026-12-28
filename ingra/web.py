@@ -57,7 +57,7 @@ def chat_of(name: str) -> Chat:
     return state["chats"][name]
 
 
-def part_dict(g: MemGraph, i: int) -> dict:
+def part_dict(g: Memory, i: int) -> dict:
     p = g.parts[i]
     return {"i": p.i, "turn": p.turn, "k": p.k, "n": p.n, "session": p.session, "head": p.head, "who": p.who,
             "text": p.text}

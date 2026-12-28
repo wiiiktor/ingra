@@ -2,19 +2,13 @@
 
 Ingra gives small language models memory across long conversations. It keeps every turn in a local graph and selects a few relevant passages for each question. The reader can be any model behind an OpenAI-compatible chat endpoint.
 
-[Watch the graph](https://wiiiktor.github.io/ingra/) · [Run locally](#run-locally) · [Results by model](docs/RESULTS.md) · [How it works](docs/METHOD.md)
+[Run locally](#run-locally) · [Results by model](docs/RESULTS.md) · [How it works](docs/METHOD.md)
 
 ![Mean input tokens and results for Standard and Ingra across ten models. BEAM scores rose from 13.8 to 23.7 percent, LongMemEval-S accuracy from 18.2 to 40.6 percent, and LoCoMo accuracy from 19.4 to 53.2 percent.](docs/assets/card.png)
 
 **Standard** sends the newest turns that fit the model’s window. **Ingra** searches the entire history and sends selected passages in chronological order. Each comparison uses the same reader and questions. The left bars show the full prompt, including instructions and the question. BEAM uses rubric scores. The other two benchmarks measure answer accuracy.
 
 The 57–78% range compares mean input tokens across ten readers on each benchmark. These are local evaluations with 2k, 4k and 8k windows. LongMemEval-S uses a 124-question subset. The walk checkpoint varies by benchmark. [See the protocol, limitations and raw totals](docs/RESULTS.md).
-
-## Try a conversation
-
-A visitor asks where the spare key for the observatory dome is. The answer was recorded in the second session. Several sessions later, someone mentions fixing the dome motor.
-
-In the [recorded example](https://wiiiktor.github.io/ingra/), the graph selects two of 24 messages. Granite 3.0 2B finds the blue atlas on the library desk with either prompt. It receives **117 tokens** with Ingra and **614** with the whole conversation. The example uses a fictional history and real model replies.
 
 ## Run locally
 
@@ -26,16 +20,15 @@ cd ingra
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install ".[memory,web]"
-python examples/observatory.py
 ```
 
-The example prints selected passages without calling a chat model. To ask your own questions, point Ingra at a running chat server. It can discover the first model from the server’s `/models` endpoint, or you can set `INGRA_MODEL` explicitly.
+Retrieval works without a chat server. For interactive chat, point Ingra at a running chat server. It can discover the first model from the server’s `/models` endpoint, or you can set `INGRA_MODEL` explicitly.
 
 ```bash
 INGRA_BASE_URL=http://127.0.0.1:8090/v1 ingra
 ```
 
-Open [localhost:8765](http://127.0.0.1:8765/). The web app stores conversations as plain text in `~/.ingra/conversations/`. The configured reader receives the question and selected passages. Use a local endpoint for private conversations. The public demo only replays the fictional example.
+Open [localhost:8765](http://127.0.0.1:8765/). The web app stores conversations as plain text in `~/.ingra/conversations/`. The configured reader receives the question and selected passages. Use a local endpoint for private conversations.
 
 ## Retrieve passages in Python
 
@@ -43,11 +36,11 @@ Open [localhost:8765](http://127.0.0.1:8765/). The web app stores conversations 
 from ingra import Memory
 
 memory = Memory(budget=1292)
-memory.add(0, "I left the spare dome key inside the blue atlas.", 1, "2025-03-02", "user")
-memory.add(1, "The atlas is on the library desk.", 1, "2025-03-02", "user")
-memory.add(2, "We repaired the dome motor.", 2, "2025-03-05", "user")
+memory.add(0, "I put the spare monitor cable in the top drawer.", 1, "2025-03-02", "user")
+memory.add(1, "The bottom drawer holds the manuals.", 1, "2025-03-02", "user")
+memory.add(2, "We replaced the monitor stand.", 2, "2025-03-05", "user")
 
-context, info = memory.read("Where is the spare dome key?")
+context, info = memory.read("Where did I put the spare monitor cable?")
 print(context)         # Selected passages in time order
 print(info["chosen"])  # Graph part IDs in relevance order
 ```

@@ -2,11 +2,11 @@
 
 The [Unlicense](LICENSE) covers Ingra’s own source code. Third-party work retains its own terms.
 
-## Browser demo
+## Local graph viewer
 
 The graph viewer bundles Three.js, 3d-force-graph and related packages. [Full package notices](ingra/static/vendor/NOTICES.txt) accompany the JavaScript. The exact dependency versions are in the [lockfile](ingra/static/build/package-lock.json). The Ubuntu font is © Canonical Ltd and distributed under the [Ubuntu Font Licence](ingra/static/vendor/fonts/UBUNTU-FONT-COPYRIGHT.txt).
 
-The example history was written for this repository. Its two recorded replies use Granite 3.0 2B Instruct. Model files for the reader, grader and pretrained embedder are not distributed here.
+Model files for the reader, grader and pretrained embedder are not distributed here.
 
 ## Retrieval and training
 

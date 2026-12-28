@@ -25,4 +25,4 @@ jobs:
       - run: python benchmarks/summarize.py
       - name: Verify installed package
         working-directory: ${{ runner.temp }}
-        run: python -c "from ingra.memory import WEIGHTS; from ingra.web import WEB; assert (WEB/'memory/observatory.json').is_file() and (WEIGHTS/'policy.npz').is_file()"
+        run: python -c "from ingra.memory import WEIGHTS; from ingra.web import WEB; assert (WEB/'index.html').is_file() and (WEIGHTS/'policy.npz').is_file()"

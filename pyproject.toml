@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ingra"
-version = "0.3.0"
+version = "0.3.1"
 description = "Local conversation memory with a learned graph walk and passage routing"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -25,4 +25,4 @@ ingra = "ingra.web:main"
 packages = ["ingra"]
 
 [tool.setuptools.package-data]
-ingra = ["project_days.json", "weights/*.npz", "weights/*.json", "static/*.html", "static/*.css", "static/*.js", "static/vendor/*.js", "static/vendor/NOTICES.txt", "static/vendor/fonts/*", "static/memory/*.json"]
+ingra = ["project_days.json", "weights/*.npz", "weights/*.json", "static/*.html", "static/*.css", "static/*.js", "static/vendor/*.js", "static/vendor/NOTICES.txt", "static/vendor/fonts/*"]

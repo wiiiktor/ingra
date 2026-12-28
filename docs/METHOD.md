@@ -16,7 +16,7 @@ The default `Memory()` uses the transfer walk and the same frozen routing policy
 
 | Walk | Use in these results | Data boundary |
 | --- | --- | --- |
-| `transfer` | LongMemEval-S and the example | 1,230 LoCoMo training questions and 9,058 generated questions in conversation histories. No LongMemEval or BEAM training examples for this walk. |
+| `transfer` | LongMemEval-S and default retrieval | 1,230 LoCoMo training questions and 9,058 generated questions in conversation histories. No LongMemEval or BEAM training examples for this walk. |
 | `fold0` | BEAM and the first LoCoMo evaluation half | Excluded LoCoMo conversations 26, 30, 41, 42 and 43. |
 | `fold1` | Second LoCoMo evaluation half | Excluded LoCoMo conversations 44, 47, 48, 49 and 50. |
 
