@@ -1,6 +1,6 @@
 # Ingra benchmark results
 
-[Overview](../README.md) · [CSV](../benchmarks/results.csv) · [Checkpoints](METHOD.md)
+[Overview](../README.md) · [CSV](../benchmarks/results.csv) · [Checkpoints](METHOD.md) · [1.0 default-checkpoint validation](VALIDATION.md)
 
 ![Comparison across BEAM, LongMemEval-S and LoCoMo](assets/card.png)
 
