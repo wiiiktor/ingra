@@ -1,0 +1,4 @@
+ingra/static/vendor/** linguist-vendored -whitespace
+*.npz binary
+*.png binary
+*.ttf binary

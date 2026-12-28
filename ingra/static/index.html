@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ingra · Explore conversation memory</title>
+  <meta name="description" content="See which messages a learned graph walk selects from a conversation.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="memory.css">
+</head>
+<body>
+<header>
+  <div class="head">
+    <div class="title"><b>INGRA</b> <span>· Explore conversation memory</span></div>
+    <div id="steps">
+      <div class="step" data-step="1"><i>1</i><span>Every turn goes into the graph, word for word</span></div>
+      <div class="step" data-step="2"><i>2</i><span>Code links it: next turn · shared words · similar turns</span></div>
+      <div class="step" data-step="3"><i>3</i><span>A question lights up what the model reads</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="graphwrap">
+    <div id="viz"></div>
+    <div id="stats">
+      <div class="stat"><b>Conversation</b><span id="stConv">–</span></div>
+      <div class="stat ctx"><b>Whole conversation</b><span id="stCtx">–</span></div>
+      <div class="stat read"><b>Graph reads</b><span id="stRead">–</span></div>
+    </div>
+    <div id="legend">
+      <span><i style="background:#59d478"></i>user</span>
+      <span><i style="background:#ffd43b"></i>assistant</span>
+      <span><i class="seed"></i>search hit</span>
+      <span><i class="pick"></i>read by the model</span>
+      <span><i class="gold"></i>reference evidence</span>
+    </div>
+    <div id="tip"></div>
+  </section>
+  <aside>
+    <div class="card hidden" id="liveCard">
+      <span class="lbl">Local chat · messages saved on this computer</span>
+      <div id="liveLog"></div>
+      <div class="row"><textarea id="liveIn" rows="2" placeholder="Tell it something, or ask about something you said before"></textarea>
+        <button id="liveSend" class="yellow">Send</button></div>
+      <div class="hint" id="liveMeta">The reader sees your message and selected history.</div>
+    </div>
+    <div class="card">
+      <span class="lbl">Conversation</span>
+      <select id="pick"></select>
+      <div class="hint" id="pickMeta"></div>
+    </div>
+    <div class="card" id="qCard">
+      <span class="lbl">Question</span>
+      <div id="qText">–</div>
+      <div class="hint" id="qMeta"></div>
+      <div class="row"><button id="btnPlay" class="yellow">▶ Replay</button><button id="btnAsk">Show retrieval</button></div>
+    </div>
+    <div class="card" id="ansCard">
+      <div class="ans" id="ansCtx"><em>whole conversation in context</em><span>–</span></div>
+      <div class="ans" id="ansGraph"><em>graph only</em><span>–</span></div>
+      <div class="ans gold" id="ansGold"><em>reference answer</em><span>–</span></div>
+    </div>
+    <div class="card" id="readCard">
+      <span class="lbl" id="readLbl">What the model read</span>
+      <div id="readList"></div>
+    </div>
+  </aside>
+</main>
+<footer id="foot"></footer>
+<script src="vendor/viz.bundle.js"></script>
+<script src="memory.js"></script>
+</body>
+</html>

@@ -1,0 +1,726 @@
+{
+  "id": "observatory",
+  "bench": "example",
+  "source": "Fictional example · Granite 3.0 2B",
+  "tokens": 614,
+  "sessions": 6,
+  "turns": 24,
+  "parts": [
+    {
+      "i": 0,
+      "turn": 0,
+      "k": 1,
+      "n": 1,
+      "session": 1,
+      "head": "2025-03-01",
+      "who": "user",
+      "text": "I volunteered to help at the observatory this spring."
+    },
+    {
+      "i": 1,
+      "turn": 1,
+      "k": 1,
+      "n": 1,
+      "session": 1,
+      "head": "2025-03-01",
+      "who": "assistant",
+      "text": "Would you like to plan a tour?"
+    },
+    {
+      "i": 2,
+      "turn": 2,
+      "k": 1,
+      "n": 1,
+      "session": 1,
+      "head": "2025-03-01",
+      "who": "user",
+      "text": "We will start with the big telescope on the main floor."
+    },
+    {
+      "i": 3,
+      "turn": 3,
+      "k": 1,
+      "n": 1,
+      "session": 1,
+      "head": "2025-03-01",
+      "who": "assistant",
+      "text": "I can draft a short introduction to the telescope."
+    },
+    {
+      "i": 4,
+      "turn": 4,
+      "k": 1,
+      "n": 1,
+      "session": 2,
+      "head": "2025-03-02",
+      "who": "user",
+      "text": "The spare key for the observatory dome is in the blue atlas on the library desk."
+    },
+    {
+      "i": 5,
+      "turn": 5,
+      "k": 1,
+      "n": 1,
+      "session": 2,
+      "head": "2025-03-02",
+      "who": "assistant",
+      "text": "I'll remember where you left it."
+    },
+    {
+      "i": 6,
+      "turn": 6,
+      "k": 1,
+      "n": 1,
+      "session": 2,
+      "head": "2025-03-02",
+      "who": "user",
+      "text": "I need an idea for a rainy night at the observatory."
+    },
+    {
+      "i": 7,
+      "turn": 7,
+      "k": 1,
+      "n": 1,
+      "session": 2,
+      "head": "2025-03-02",
+      "who": "assistant",
+      "text": "Try a workshop on reading star maps."
+    },
+    {
+      "i": 8,
+      "turn": 8,
+      "k": 1,
+      "n": 1,
+      "session": 3,
+      "head": "2025-03-03",
+      "who": "user",
+      "text": "What can visitors see through binoculars in winter?"
+    },
+    {
+      "i": 9,
+      "turn": 9,
+      "k": 1,
+      "n": 1,
+      "session": 3,
+      "head": "2025-03-03",
+      "who": "assistant",
+      "text": "The Pleiades are a good starting point."
+    },
+    {
+      "i": 10,
+      "turn": 10,
+      "k": 1,
+      "n": 1,
+      "session": 3,
+      "head": "2025-03-03",
+      "who": "user",
+      "text": "The tour begins at dusk on Friday. We have eight guests."
+    },
+    {
+      "i": 11,
+      "turn": 11,
+      "k": 1,
+      "n": 1,
+      "session": 3,
+      "head": "2025-03-03",
+      "who": "assistant",
+      "text": "I'll put the visitor count on the tour checklist."
+    },
+    {
+      "i": 12,
+      "turn": 12,
+      "k": 1,
+      "n": 1,
+      "session": 4,
+      "head": "2025-03-04",
+      "who": "user",
+      "text": "Please add pencils, chairs and red flashlights to that checklist."
+    },
+    {
+      "i": 13,
+      "turn": 13,
+      "k": 1,
+      "n": 1,
+      "session": 4,
+      "head": "2025-03-04",
+      "who": "assistant",
+      "text": "Done. I included supplies for all eight guests."
+    },
+    {
+      "i": 14,
+      "turn": 14,
+      "k": 1,
+      "n": 1,
+      "session": 4,
+      "head": "2025-03-04",
+      "who": "user",
+      "text": "I borrowed a camera to photograph the moon."
+    },
+    {
+      "i": 15,
+      "turn": 15,
+      "k": 1,
+      "n": 1,
+      "session": 4,
+      "head": "2025-03-04",
+      "who": "assistant",
+      "text": "A tripod will help keep the images sharp."
+    },
+    {
+      "i": 16,
+      "turn": 16,
+      "k": 1,
+      "n": 1,
+      "session": 5,
+      "head": "2025-03-05",
+      "who": "user",
+      "text": "We repaired the motor that rotates the dome last Tuesday."
+    },
+    {
+      "i": 17,
+      "turn": 17,
+      "k": 1,
+      "n": 1,
+      "session": 5,
+      "head": "2025-03-05",
+      "who": "assistant",
+      "text": "I'll add that repair to the maintenance log."
+    },
+    {
+      "i": 18,
+      "turn": 18,
+      "k": 1,
+      "n": 1,
+      "session": 5,
+      "head": "2025-03-05",
+      "who": "user",
+      "text": "Our guide will meet the group outside the library."
+    },
+    {
+      "i": 19,
+      "turn": 19,
+      "k": 1,
+      "n": 1,
+      "session": 5,
+      "head": "2025-03-05",
+      "who": "assistant",
+      "text": "I'll use the library entrance as the meeting point."
+    },
+    {
+      "i": 20,
+      "turn": 20,
+      "k": 1,
+      "n": 1,
+      "session": 6,
+      "head": "2025-03-06",
+      "who": "user",
+      "text": "Can you help me plan a snack for the visitors?"
+    },
+    {
+      "i": 21,
+      "turn": 21,
+      "k": 1,
+      "n": 1,
+      "session": 6,
+      "head": "2025-03-06",
+      "who": "assistant",
+      "text": "A tray of apples and cups of hot chocolate would work."
+    },
+    {
+      "i": 22,
+      "turn": 22,
+      "k": 1,
+      "n": 1,
+      "session": 6,
+      "head": "2025-03-06",
+      "who": "user",
+      "text": "Friday's forecast finally looks clear."
+    },
+    {
+      "i": 23,
+      "turn": 23,
+      "k": 1,
+      "n": 1,
+      "session": 6,
+      "head": "2025-03-06",
+      "who": "assistant",
+      "text": "Enjoy the stars!"
+    }
+  ],
+  "hubs": {
+    "observatory": [
+      0,
+      4,
+      6
+    ],
+    "help": [
+      0,
+      15,
+      20
+    ],
+    "tour": [
+      1,
+      10,
+      11
+    ],
+    "would": [
+      1,
+      21
+    ],
+    "plan": [
+      1,
+      20
+    ],
+    "telescope": [
+      2,
+      3
+    ],
+    "dome": [
+      4,
+      16
+    ],
+    "library": [
+      4,
+      18,
+      19
+    ],
+    "visitors": [
+      8,
+      20
+    ],
+    "point": [
+      9,
+      19
+    ],
+    "friday": [
+      10,
+      22
+    ],
+    "eight": [
+      10,
+      13
+    ],
+    "guests": [
+      10,
+      13
+    ],
+    "checklist": [
+      11,
+      12
+    ],
+    "add": [
+      12,
+      17
+    ]
+  },
+  "similar": [
+    [
+      [
+        6,
+        0.899
+      ],
+      [
+        14,
+        0.89
+      ],
+      [
+        3,
+        0.881
+      ]
+    ],
+    [
+      [
+        20,
+        0.901
+      ],
+      [
+        23,
+        0.875
+      ],
+      [
+        6,
+        0.873
+      ]
+    ],
+    [
+      [
+        6,
+        0.876
+      ],
+      [
+        9,
+        0.874
+      ],
+      [
+        19,
+        0.873
+      ]
+    ],
+    [
+      [
+        6,
+        0.893
+      ],
+      [
+        19,
+        0.884
+      ],
+      [
+        0,
+        0.881
+      ]
+    ],
+    [
+      [
+        2,
+        0.834
+      ],
+      [
+        12,
+        0.83
+      ],
+      [
+        7,
+        0.823
+      ]
+    ],
+    [
+      [
+        17,
+        0.869
+      ],
+      [
+        1,
+        0.865
+      ],
+      [
+        11,
+        0.863
+      ]
+    ],
+    [
+      [
+        0,
+        0.899
+      ],
+      [
+        3,
+        0.893
+      ],
+      [
+        14,
+        0.886
+      ]
+    ],
+    [
+      [
+        3,
+        0.873
+      ],
+      [
+        2,
+        0.869
+      ],
+      [
+        23,
+        0.868
+      ]
+    ],
+    [
+      [
+        20,
+        0.85
+      ],
+      [
+        6,
+        0.835
+      ],
+      [
+        12,
+        0.832
+      ]
+    ],
+    [
+      [
+        23,
+        0.88
+      ],
+      [
+        2,
+        0.874
+      ],
+      [
+        1,
+        0.867
+      ]
+    ],
+    [
+      [
+        13,
+        0.886
+      ],
+      [
+        16,
+        0.847
+      ],
+      [
+        2,
+        0.847
+      ]
+    ],
+    [
+      [
+        19,
+        0.901
+      ],
+      [
+        17,
+        0.895
+      ],
+      [
+        18,
+        0.874
+      ]
+    ],
+    [
+      [
+        7,
+        0.842
+      ],
+      [
+        17,
+        0.839
+      ],
+      [
+        6,
+        0.838
+      ]
+    ],
+    [
+      [
+        10,
+        0.886
+      ],
+      [
+        0,
+        0.867
+      ],
+      [
+        21,
+        0.865
+      ]
+    ],
+    [
+      [
+        0,
+        0.89
+      ],
+      [
+        6,
+        0.886
+      ],
+      [
+        3,
+        0.877
+      ]
+    ],
+    [
+      [
+        3,
+        0.878
+      ],
+      [
+        17,
+        0.865
+      ],
+      [
+        11,
+        0.863
+      ]
+    ],
+    [
+      [
+        0,
+        0.862
+      ],
+      [
+        22,
+        0.852
+      ],
+      [
+        2,
+        0.851
+      ]
+    ],
+    [
+      [
+        19,
+        0.899
+      ],
+      [
+        11,
+        0.895
+      ],
+      [
+        0,
+        0.88
+      ]
+    ],
+    [
+      [
+        11,
+        0.874
+      ],
+      [
+        2,
+        0.866
+      ],
+      [
+        0,
+        0.859
+      ]
+    ],
+    [
+      [
+        11,
+        0.901
+      ],
+      [
+        17,
+        0.899
+      ],
+      [
+        3,
+        0.884
+      ]
+    ],
+    [
+      [
+        1,
+        0.901
+      ],
+      [
+        6,
+        0.875
+      ],
+      [
+        0,
+        0.857
+      ]
+    ],
+    [
+      [
+        13,
+        0.865
+      ],
+      [
+        15,
+        0.856
+      ],
+      [
+        6,
+        0.845
+      ]
+    ],
+    [
+      [
+        9,
+        0.866
+      ],
+      [
+        6,
+        0.857
+      ],
+      [
+        0,
+        0.856
+      ]
+    ],
+    [
+      [
+        9,
+        0.88
+      ],
+      [
+        1,
+        0.875
+      ],
+      [
+        7,
+        0.868
+      ]
+    ]
+  ],
+  "evidence": [
+    4
+  ],
+  "questions": [
+    {
+      "q": "Where did I put the spare key for the observatory dome?",
+      "type": "Recorded answers · one source",
+      "seeds": [
+        4,
+        0,
+        6,
+        16,
+        3,
+        11,
+        13,
+        2,
+        5,
+        1,
+        14,
+        12,
+        7,
+        17,
+        15,
+        19,
+        9,
+        8,
+        10,
+        18
+      ],
+      "heat": [
+        0.28766,
+        0.00237,
+        0.1044,
+        0.03885,
+        1.0,
+        0.01468,
+        0.13167,
+        0.00152,
+        0.00685,
+        0.02199,
+        0.01422,
+        0.02525,
+        0.03969,
+        0.0303,
+        0.16661,
+        0.02958,
+        0.39684,
+        0.01384,
+        0.02479,
+        0.11224,
+        0.00496,
+        0.008,
+        0.01979,
+        0.00035
+      ],
+      "gold": "Inside the blue atlas on the library desk.",
+      "arms": {
+        "context": {
+          "pred": "The spare key for the observatory dome is in the blue atlas on the library desk.",
+          "tokens": 614
+        },
+        "graph": {
+          "pred": "The blue atlas on the library desk.",
+          "tokens": 117,
+          "chosen": [
+            4,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

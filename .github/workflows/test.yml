@@ -1,0 +1,28 @@
+name: Test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Install CPU dependencies and package
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install ".[memory,web,test]"
+      - run: python -m pytest -q
+      - run: python benchmarks/summarize.py
+      - name: Verify installed package
+        working-directory: ${{ runner.temp }}
+        run: python -c "from ingra.memory import WEIGHTS; from ingra.web import WEB; assert (WEB/'memory/observatory.json').is_file() and (WEIGHTS/'policy.npz').is_file()"

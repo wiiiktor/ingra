@@ -1,0 +1,39 @@
+{
+  "transfer": {
+    "sha256": "7361e763fa32bac085d092dfc688c105e836aec0cf7a1b4b46649d0acef9bc04",
+    "parameters": 610710,
+    "original_sha256": "f27cf9ac697a3c6ce22da0f656dfaf202239702f8faae8398dbffd867f305cf6",
+    "sources": {
+      "locomo": 1230,
+      "cm": 9058
+    }
+  },
+  "fold0": {
+    "sha256": "c36028afbd5583b02c733c83f94b0edd071591c786e112707fcdb9193ffc6954",
+    "parameters": 610710,
+    "original_sha256": "0a182443c3971c4a5d0d5ccd967b5472504bbb09b095bff1e16b7d40a3bb3152",
+    "test_convs": [
+      "conv-26",
+      "conv-30",
+      "conv-41",
+      "conv-42",
+      "conv-43"
+    ]
+  },
+  "fold1": {
+    "sha256": "0fe090116776feceb715e1eb3e7713def30a4e368a4f5d9d220aff5da80dae3b",
+    "parameters": 610710,
+    "original_sha256": "755a92c89346351183a2d2d0e5f2bb78e1b7cefb4a9b660d65ef3481c294815a",
+    "test_convs": [
+      "conv-44",
+      "conv-47",
+      "conv-48",
+      "conv-49",
+      "conv-50"
+    ]
+  },
+  "policy": {
+    "sha256": "57b5fe3f985e7699108dfb6ff034fa9b9affe8039e4cbbedfadc1ffee5e0c37e",
+    "bytes": 85464
+  }
+}

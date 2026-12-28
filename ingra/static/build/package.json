@@ -1,0 +1,14 @@
+{
+  "name": "ingra-viz-build",
+  "private": true,
+  "version": "0.0.0",
+  "dependencies": {
+    "3d-force-graph": "^1.81.8",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0",
+    "three-spritetext": "^1.10.0"
+  },
+  "scripts": {
+    "build": "esbuild entry.js --bundle --minify --format=iife --legal-comments=eof --outfile=../vendor/viz.bundle.js"
+  }
+}
