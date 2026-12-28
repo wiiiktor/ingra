@@ -1,6 +1,6 @@
 # Ingra 1.0 on held-out conversations
 
-[Results by reader](https://github.com/wiiiktor/ingra/releases/tag/v1.0) · [Earlier benchmarks](RESULTS.md) · [Model details](METHOD.md)
+[Charts by length, window and question type](VALIDATION_GROUPS.md) · [Results by reader](https://github.com/wiiiktor/ingra/releases/tag/v1.0) · [Earlier benchmarks](RESULTS.md) · [Model details](METHOD.md)
 
 This comparison tests the retrieval defaults a user gets with `Memory()`. The three earlier benchmarks used different walk checkpoints. In particular, the default walk trained on LoCoMo, so running it again on LoCoMo would give it a training advantage.
 

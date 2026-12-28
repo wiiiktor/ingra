@@ -1,0 +1,45 @@
+panel,group,pairs,standard_input_tokens,ingra_input_tokens,standard_correct,ingra_correct,gained,lost
+overview,All questions,3000,9044665,1607721,991,1406,667,252
+overview,Entire conversation fit,1153,3967052,608149,451,510,189,130
+overview,History needed truncation,1847,5077613,999572,540,896,478,122
+overview,Full history · answer present,922,3173750,485528,289,297,131,123
+overview,Full history · answer missing,231,793302,122621,162,213,58,7
+windows,All ten models,3000,9044665,1607721,991,1406,667,252
+windows,2k window · 3 models,900,1250578,477891,184,401,254,37
+windows,4k window · 4 models,1200,3777013,638967,459,617,276,118
+windows,8k window · 3 models,900,4017074,490863,348,388,137,97
+full-history,All complete histories,1153,3967052,608149,451,510,189,130
+full-history,"Under 2,048 tokens",174,285311,75557,74,81,28,21
+full-history,"2,048 to 4,095 tokens",649,1930918,369371,251,301,118,68
+full-history,"4,096 tokens or more",330,1750823,163221,126,128,43,41
+small,Five-model mean,1500,5013340,796340,468,600,289,157
+small,OLMo 2 · 1B · 4k,300,922651,145037,114,120,42,36
+small,Falcon 3 · 1B · 8k,300,1362447,165976,96,105,38,29
+small,StableLM 2 · 1.6B · 4k,300,937459,155408,97,142,76,31
+small,SmolLM · 1.7B · 2k,300,416848,158517,47,112,82,17
+small,SmolLM2 · 1.7B · 8k,300,1373935,171402,114,121,51,44
+recency,All answerable questions,2400,7227796,1283920,612,903,517,226
+recency,0 to 4 messages later,750,2140691,466493,199,268,151,82
+recency,5 to 14 messages later,980,2890313,513347,300,419,222,103
+recency,15 or more messages later,670,2196792,304080,113,216,144,41
+questions,All answerable questions,2400,7227796,1283920,612,903,517,226
+questions,Individual facts,600,1831887,285126,268,382,186,72
+questions,Changed information,600,1866221,283329,194,311,179,62
+questions,Several messages needed,600,1713719,435740,97,157,112,52
+questions,Event dates,600,1815969,279725,53,53,40,40
+changes,All questions about changes,600,1866221,283329,194,311,179,62
+changes,What is true now?,300,954262,150637,123,169,81,35
+changes,What was true before?,300,911959,132692,71,142,98,27
+changes,Full history · current value,95,359678,48259,39,46,19,12
+changes,Full history · previous value,108,378477,43530,35,39,19,15
+missing,All unanswerable questions,600,1816869,323801,379,503,150,26
+missing,Entire conversation fit,231,793302,122621,162,213,58,7
+missing,History needed truncation,369,1023567,201180,217,290,92,19
+missing,Control · answer present,2400,7227796,1283920,612,903,517,226
+length,"Up to 2,048 tokens",234,369480,101814,92,111,42,23
+length,"2,049 to 4,096 tokens",1146,2982485,627011,383,536,253,100
+length,"4,097 to 8,192 tokens",1244,4202692,623095,399,573,284,110
+length,"Over 8,192 tokens",376,1490008,255801,117,186,88,19
+evidence,All multi-source questions,600,1713719,435740,97,157,112,52
+evidence,Ingra found all source turns,300,781328,243482,63,122,82,23
+evidence,Ingra missed a source turn,300,932391,192258,34,35,30,29
