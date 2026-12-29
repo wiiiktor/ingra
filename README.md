@@ -1,4 +1,9 @@
-# Ingra
+<h1 id="ingra">
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/assets/ingra-mobile.jpg">
+    <img src="docs/assets/ingra.jpg" width="100%" alt="Ingra uses BM25, vector search and a learned graph walk to find “in the top drawer” when asked where the spare monitor cable is." title="Where did I put the spare monitor cable?">
+  </picture>
+</h1>
 
 Ingra gives small language models memory across long conversations. It keeps every turn in a local graph and selects a few relevant passages for each question. The reader can be any model behind an OpenAI-compatible chat endpoint.
 
