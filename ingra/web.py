@@ -48,7 +48,8 @@ def chat_of(name: str) -> Chat:
     if not NAME_RE.match(name):
         raise HTTPException(400, "a conversation name is 2-41 lowercase letters, digits or dashes")
     if name not in state["chats"]:
-        graph = Memory(budget=int(os.getenv("INGRA_BUDGET", "1292")), embedder=embedder())
+        graph = Memory(budget=int(os.getenv("INGRA_BUDGET", "1292")), embedder=embedder(),
+                       selector=os.getenv("INGRA_SELECTOR", "default"))
         c = Chat(llm(), graph, max_tokens=int(os.getenv("INGRA_OUTPUT", "256")))
         p = CONV / f"{name}.jsonl"
         if p.exists():

@@ -35,5 +35,13 @@
   "policy": {
     "sha256": "57b5fe3f985e7699108dfb6ff034fa9b9affe8039e4cbbedfadc1ffee5e0c37e",
     "bytes": 85464
+  },
+  "links": {
+    "sha256": "8e0b05ac5a408927e1444114925aa8229ee57969ce5ee5b2c99dc16392fa95a4",
+    "bytes": 32082
+  },
+  "count_model": {
+    "sha256": "3fb89827d1f38456acbb5959f3f836e5f635f2719ecd691c05804e303e854a0f",
+    "bytes": 625754
   }
 }

@@ -17,6 +17,15 @@ The 57–78% range compares mean input tokens across ten readers on each benchma
 
 **[Ingra 1.0 validation](docs/VALIDATION.md#results)** used one default checkpoint across all ten readers on 300 held-out conversations with generated questions. Mean input fell from 3,015 to 536 tokens (82.2% fewer), and graded accuracy went from 33.0% to 46.9%. These results are separate from the three benchmarks above.
 
+## New in 1.1
+
+Two optional selectors let you choose how Ingra handles linked facts and direct matches. **The default stays the same.**
+
+- `Memory(selector="pair")` can select two related turns. On 324 controlled histories, two-hop accuracy rose from 31.82% to 42.50% and mean input fell from 499 to 364 tokens. Personal scenarios accounted for most of the gain.
+- `memory.rank(question, "e5_first")` keeps the strongest vector match first. On ten Polish note questions repeated in six file orders, top-three hits rose from 34/60 to 49/60. Always keeping this hit reduced chat accuracy in a separate test.
+
+[Try the selectors, compare the ten readers and reproduce the note test](docs/SELECTORS.md)
+
 ## Run locally
 
 Use Python 3.10 or later in a virtual environment. The first call downloads [multilingual E5-small](https://huggingface.co/intfloat/multilingual-e5-small). The walk and routing weights ship with Ingra.
