@@ -1,0 +1,61 @@
+repo,revision,target_line,question
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,68,Where will the coding agent look for my files when it starts?
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,155,Which port does the desktop model server from LM Studio use?
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,197,Where is the bundled list of available models kept?
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,302,Which file controls the size of the context for each model?
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,304,How do I temporarily change how many tokens the agent can spend thinking?
+itayinbarr/little-coder,ae68596589681b1ec0a2d4d30af8cb834ac7bac1,492,What is the minimum version of Node I need?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,167,Where are saved conversations kept on disk?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,215,How do I see the names of all my chat sessions?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,222,How can I print the entire transcript of just one conversation?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,293,Where do I put a new custom function?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,350,How do I bypass a previously saved answer to a repeated prompt?
+TheR1D/shell_gpt,a082bd5327ce0c4ef5a0284d9060e833be9444a6,367,What is the default setting for how many messages each chat remembers?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,47,Which project was Open Interpreter forked from?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,49,How can I switch the harness during a session?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,77,Which SDK constructor option points to the interpreter executable?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,96,Which hidden folder holds application-specific settings and state?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,110,Which operating systems have native command sandboxing?
+openinterpreter/openinterpreter,60fe0c1209337e5b38000907ee2ea8139923c303,116,How do I run the agent so an editor can connect over ACP?
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,333,What database and full-text index are used to recall notes?
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,338,"When memories are removed, is usefulness or age more important?"
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,340,How do I export the agent's notes to an Obsidian vault?
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,725,What is the option for enabling approved shell runs in the MCP server?
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,806,How can I tell if a session's prompt prefix has drifted?
+AtomicBot-ai/atomic-agent,50b410e4e654cb86ba0a5973cd259f63fc7dd4db,938,How can the agent attach to a browser that is already running?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,104,Which model file format does this library read?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,126,Which property sets the length of the conversation the example remembers?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,127,How do I choose the number of layers sent to the GPU?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,139,How is the example's stored dialogue passed to a new session?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,143,How do I limit the number of tokens in a reply?
+SciSharp/LLamaSharp,6f31540862e83e5eca7fb05a0deb8c3d36afbf96,144,How do I stop generation at the next user turn?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,29,Which version introduced the new build system?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,50,Which model does the quick start download?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,53,How do I give the downloaded file permission to run on macOS?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,65,What should I add to the filename to run it on Windows?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,67,How large can a Windows executable be?
+mozilla-ai/llamafile,a8022388d26e25ec7f7d4bd34a020662ac16a250,76,Where is the guide to packaging my own model into an executable?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,14,What is the stated development status of version two?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,67,Can I chat without sending my conversations over the internet?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,76,How can I let clicks pass through the desktop character?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,79,Can I go back to an earlier conversation?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,80,Can the voice speak Japanese when my messages are in Chinese?
+Open-LLM-VTuber/Open-LLM-VTuber,992309c0aa19845960228f880013d4685fde93b5,109,What update command is recommended for installations newer than 1.0.0?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,39,What engine is used for local inference without a network?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,43,Which format can I use to move my chats between devices?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,46,Which companion app can read replies aloud?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,48,Does the application include advertising or telemetry?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,79,What is the Android build command?
+Mobile-Artificial-Intelligence/maid,60206bd164bbe271e74543cc616de5f2278da511,82,Where can I find the release APK after compilation?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,35,What version of the character card format is supported?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,36,Can a single character have several separate conversations?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,38,Can I have the device read responses out loud?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,54,Which loading option makes a local copy for potentially faster startups?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,55,How can I use a big model file without duplicating it?
+Vali-98/ChatterUI,4ae5fcc82af81de5e148f8ba3123989ac8d28dcf,59,What quantization is recommended for a recent Snapdragon phone?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,48,Which object scopes voice playback in the speech pipeline?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,53,How does the runtime decide which engine to use on this device?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,151,Which module do I register for Apple-native embeddings in Swift?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,312,Which browser package handles embeddings and voice activity detection?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,342,Where does the actual inference run in an Electron application?
+RunanywhereAI/runanywhere-sdks,24152334681a50bcf95f75f745680f93f087bbbf,393,What command serves a model through the OpenAI API on port 8080?
