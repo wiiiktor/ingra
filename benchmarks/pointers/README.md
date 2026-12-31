@@ -27,6 +27,23 @@ The new scoring rule uses three question embeddings instead of one for whole-que
 
 The examples were written for these two public files with AI assistance, after inspecting the single-question results. They have an explicit question mark between halves. The gain over separate searches was two cases, both on twinny. It remains unclear whether the method helps on ordinary conversations, implicit follow-up questions or tasks requiring a second search conditioned on the first answer.
 
+## What happens when one part changes?
+
+I paired all six [earlier questions](../readmes/questions.csv) within each of ten other README files. That gives 150 pairs, each tested in both orders. These are 300 related tests made from 60 known questions. They deliberately combine questions that can be answered independently. No pair requires using the first answer to discover the second.
+
+| E5 ranking with two passages | Both sources found, 300 queries | Correct in both orders, 150 pairs | Source set changed on reversal, 150 pairs |
+|---|---:|---:|---:|
+| Whole question | 61 | 24 | 47 |
+| Separate searches | **154** | **77** | **0** |
+| Remove one half at a time | 153 | 76 | 8 |
+| Use removal only when the top hits coincide | 152 | 76 | **0** |
+
+The initial advantage of removing one half disappeared. Relative to separate searches it fixed 17 cases and broke 18. When I kept the first question and replaced only the second with one of four alternatives, separate searches lost the previously retrieved first source in **4 of 864** comparisons. The removal rule lost it in **42 of 848**. Each denominator counts only comparisons where that method found the first source before the swap.
+
+There is a labeling problem too. Ten of those 17 fixes concern the same LLamaSharp question about GPU layers. Separate searches retrieved [advice about setting GpuLayerCount](https://github.com/SciSharp/LLamaSharp/blob/6f31540862e83e5eca7fb05a0deb8c3d36afbf96/README.md#L191). The removal rule found [the marked example](https://github.com/SciSharp/LLamaSharp/blob/6f31540862e83e5eca7fb05a0deb8c3d36afbf96/README.md#L127). If both count, the separate and removal scores become 164 and 153. This is a sensitivity check identified after looking at the results. The table keeps the original labels.
+
+For independent questions I would start with separate searches. A useful training test would change a single fact in a question and check whether the evidence for the unchanged part survives. Several passages can support the same fact, so the labels should allow equivalent sources.
+
 ## When the description and value are on separate lines
 
 I also tried routing a matching code comment to the following command and adding extra searchable text for comments and table headings. A key combines a command with its comment, or a table row with its section and column names. A key can raise a passage's score but never occupies its own result slot.
@@ -56,3 +73,4 @@ The simple Markdown parser assigns one turn to each nonempty line except triple-
 
 - [Queries and pinned revisions](questions.csv) · [Single-query ranks](new.csv) · [Earlier ranks](dev.csv) · [Earlier questions and revisions](../readmes/questions.csv). Use `python check.py examples --original` for the earlier files, each under its repository name.
 - [Two-part questions and line labels](paired.csv) · [First run](paired-results.csv) · [Replay with graph controls](controls.csv). The output columns contain line numbers in retrieval order. To score, count a hit when both labels occur among the two returned numbers. A repeated label only has to appear once.
+- [Recombined queries and returned line numbers](recombined.csv) · [Script](recombine.py). To repeat the order and replacement tests, use `python recombine.py --directory examples > replay.csv` with the ten earlier files, then `python recombine.py --summarize replay.csv`. The two target line numbers identify the questions within each project. Run the summary on `recombined.csv` to check the published totals without downloading the source files.

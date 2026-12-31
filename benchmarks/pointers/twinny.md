@@ -10,6 +10,8 @@ Across eight two-part queries on this README, whole-query E5 covered **7/8**, se
 
 ![Two-part README retrieval for twinny using two passages per query. Exact source lines and results follow.](../../docs/assets/v11/twinny-paired.png)
 
+In a [follow-up on ten other README files](README.md#what-happens-when-one-part-changes), searching the parts separately found both marked sources 154 times in 300 ordered lookups. Removing one half at a time scored 153. The follow-up used 150 pairs, each asked in both orders.
+
 ## Two-part queries
 
 Bold cells contain all required lines. The numbers are README line numbers. Six queries require two lines. Two queries can be answered from one line.
