@@ -1,0 +1,17 @@
+repo,revision,target_line,question
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,100,Where are the embeddings for a project's documents stored?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,96,Which service keeps credentials for a remote language model?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,114,How many downloads can be active at the same time?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,122,What is the CPU text generation rate on a mid-range phone?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,125,What is the mid-range CPU image generation time?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,159,Which command installs the native dependencies for building on iOS?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,178,What is the iOS test framework for PDF extraction?
+off-grid-ai/OGAM,18ffdd7c41ce4bdff2618def79098b41bf800132,181,How do I run all three platform test suites in one command?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,20,Which keyboard shortcut opens inline editing?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,23,When does the workspace search index refresh?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,35,How can I use the GPU on a second computer without a relay?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,39,Can I use different providers for chat and completion?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,65,Where is the code for the React sidebar?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,66,Which directory defines communication between the extension and the gateway?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,69,Which folder contains the server's Docker files?
+twinnydotdev/twinny,7345b0b20732e4088a30dbc28ef372006d595c6c,70,Where is the Kubernetes chart kept in the source tree?

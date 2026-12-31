@@ -1,0 +1,17 @@
+project,line_a,line_b,question
+OGAM,56,106,Which speech engine talks back in Pro? Which engine transcribes my voice locally?
+OGAM,96,100,Where does the app store a remote server key? Where does it store the embeddings for uploaded project files?
+OGAM,177,178,Which framework tests DownloadManager on Android? Which framework tests DownloadManager on iOS?
+OGAM,122,125,What is the mid-range CPU text generation rate? How long does mid-range CPU image generation take?
+OGAM,155,159,Which command cleans the Android build? Which command installs pods for iOS?
+OGAM,108,100,Can I attach CSV files directly to a conversation? Which embedding model indexes project documents?
+OGAM,59,59,Which devices share chats through Personal Mesh? Does that sync require a relay?
+OGAM,163,163,What Android SDK is required for a source build? What version of Xcode is required for iOS?
+twinny,35,52,How does a developer pair with another computer without a relay? How does that developer share a computer with a team through the gateway?
+twinny,67,69,Which directory implements gateway routing? Which folder packages the gateway for Docker?
+twinny,65,66,Where does the sidebar code live? Where is the protocol connecting the editor to the gateway defined?
+twinny,51,55,What usage information is tracked for each developer key? Which feature actually stores prompts and replies?
+twinny,21,23,How do I attach the git diff to a chat? When is the workspace search index updated?
+twinny,34,36,Which providers can I run directly on my machine? Which hosted providers can I use instead?
+twinny,20,20,What shortcut starts an inline edit? Can I accept individual changes in the resulting diff?
+twinny,56,56,How are administrative changes audited? Is there a queue for machines sharing a GPU?
